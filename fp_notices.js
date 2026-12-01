@@ -1,6 +1,5 @@
-/* fp_notices.js v1.0 (01 DEC 26) - TEM: "Company notices" tab (pilot request 01 DEC 26).
-   Four cards: Network Report · Special Crew Briefings (+ SCB - Ferry Flights) · Flight Crew Notices · Flight Crew Memo,
-   each document with its DocuNet page screenshots. Data comes in Claude's flight files (data.notices) - never in the public app code.
+/* fp_notices.js v1.0 - TEM: "Company notices" tab.
+   Groups, documents and page pictures all come from the loaded flight file (data.notices) - this file holds no document names or text.
    Tap a page = full screen (FPWxc.view: pinch / double-tap zoom, swipe, pen kept per flight on this iPad). */
 window.FPNotices = (function () {
   'use strict';

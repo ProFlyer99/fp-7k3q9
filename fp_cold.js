@@ -1,5 +1,5 @@
 /* fp_cold.js v1.1 (17 NOV 26) - icing conditions per FCOM GEN Definitions on every airport (WX·NOTAM tiles and cards) and on the tabs.
-   v1.0 (17 NOV 26) - Cold weather and icing (pilot request 17 NOV 26: "follow OM-C 10.3.1.3 and build everything required, referenced to the manuals").
+   v1.0 (17 NOV 26) - Cold weather and icing .
    DEP: "❄ Icing" tab = de/anti-icing worksheet (original + fillable, kept per flight) · OM-C 10.3 procedure · A350 actions · HOT tables · departure airport.
    NOW: an "Icing – in flight" card.  ARR: "❄ Icing" tab = cold weather arrival + the next departure's de/anti-icing set (worksheet, procedure, A350, HOT, airport).
    All company text and pictures come in the 'cold' library file Claude sends (fpapp.library.v1, kind 'cold') and the airport parts in the flight file
