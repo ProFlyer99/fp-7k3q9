@@ -77,6 +77,7 @@ window.FPMount = function (rec, opt) {
   if (window.FPCold) window.FPCold.init(rec.data);   // v3.10: cold weather / icing (library 'cold' + data.cold)
   if (window.FPBrief) window.FPBrief.init(rec.data);   // v3.9.4 (+ ❄ Icing tab)
   if (window.FPWxc) window.FPWxc.init(rec.data);   // v3.9.5: OFP weather charts tab on WX·NOTAM
+  if (window.FPNotices) window.FPNotices.init(rec.data);   // v3.13: TEM -> Company notices (data.notices)
   if (window.FPTurn && $('turn')) window.FPTurn.init(rec.data);   // v3.8
 };
 

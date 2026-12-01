@@ -833,3 +833,42 @@ q.nat-ph { quotes: '“' '”'; font-weight: 650; font-family: ui-monospace, Men
 .dt-rem { font: 800 15px/1.35 ui-monospace, Menlo, monospace; background: var(--panel2); border-radius: 8px; padding: 6px 8px; margin: 6px 0; }
 .dt-out { font-weight: 800; font-size: 15px; margin: 6px 0; } .dt-r p { margin: 6px 0; font-size: 14.5px; } .dt-r small:not(:first-child) { display: block; color: var(--muted); font-size: 13px; margin-top: 4px; }
 .dt-r > small.dt-note { text-transform: none; letter-spacing: 0; font-weight: 600; font-size: 13px; color: var(--muted); margin-top: 6px; }
+
+/* v3.13 TEM -> Company notices (fp_notices.js) */
+.ntc-page .bar { display: flex; flex-direction: column; gap: 2px; margin: 0 0 10px; }
+.ntc-page .bar span { font-weight: 800; font-size: 17px; }
+.ntc-page .bar small { color: var(--mut, #8a96a3); }
+.ntc-jump { display: flex; gap: 8px; flex-wrap: wrap; margin: 0 0 12px; }
+.ntc-jump button { min-height: 44px; padding: 8px 14px; border-radius: 12px; border: 1px solid var(--line); background: var(--panel); color: var(--fg); font-weight: 700; font-size: 14px; text-align: left; }
+.ntc-jump small { display: block; font-weight: 500; opacity: .8; }
+.ntc-jump b, .ntc-cnt em { color: var(--amb, #f2a900); font-style: normal; font-weight: 800; }
+.ntc-badge { display: inline-block; min-width: 20px; padding: 0 6px; margin-left: 6px; border-radius: 10px; background: var(--amb, #f2a900); color: #1b1300; font-style: normal; font-size: 12px; line-height: 20px; }
+.ntc-card { border: 1px solid var(--line); border-radius: 16px; background: var(--panel); margin: 0 0 12px; overflow: hidden; }
+.ntc-card > summary { list-style: none; display: flex; align-items: center; gap: 10px; padding: 14px 16px; cursor: pointer; min-height: 52px; }
+.ntc-card > summary::-webkit-details-marker { display: none; }
+.ntc-card > summary::after { content: '▸'; margin-left: auto; transition: transform .2s; opacity: .7; }
+.ntc-card[open] > summary::after { transform: rotate(90deg); }
+.ntc-card > summary b { font-size: 17px; }
+.ntc-ic { font-size: 20px; }
+.ntc-cnt { color: var(--mut, #8a96a3); font-size: 14px; }
+.ntc-body { padding: 0 12px 12px; display: grid; gap: 10px; }
+.ntc-sub { border-top: 1px dashed var(--line); padding-top: 10px; display: grid; gap: 10px; }
+.ntc-subh { font-weight: 800; font-size: 14px; letter-spacing: .02em; text-transform: uppercase; opacity: .8; padding: 0 4px; }
+.ntc-doc { border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; background: color-mix(in srgb, var(--panel) 85%, var(--bg, #000)); }
+.ntc-doc.is-fl { border-color: var(--amb, #f2a900); box-shadow: inset 4px 0 0 var(--amb, #f2a900); }
+.ntc-doc header { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.ntc-num { font-size: 15px; white-space: nowrap; }
+.ntc-tt { font-weight: 600; flex: 1 1 260px; }
+.ntc-flag { font-size: 12px; font-weight: 800; padding: 2px 8px; border-radius: 10px; white-space: nowrap; }
+.ntc-flag.fl { background: var(--amb, #f2a900); color: #1b1300; }
+.ntc-flag.in { border: 1px solid var(--line); opacity: .75; }
+.ntc-meta { font-size: 13px; opacity: .75; margin-top: 3px; }
+.ntc-note { margin: 6px 0 0; font-size: 14px; }
+.ntc-pages { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 10px; margin-top: 10px; }
+.ntc-pg { border: 0; background: none; color: var(--fg); padding: 0; text-align: center; }
+.ntc-th { display: block; aspect-ratio: 0.707; background: #fff; border-radius: 6px; overflow: hidden; border: 1px solid var(--line); box-shadow: 0 2px 6px rgba(0,0,0,.25); }
+.ntc-th.land { aspect-ratio: 1.414; }
+.ntc-th img { width: 100%; height: 100%; object-fit: contain; display: block; }
+.ntc-pg small { display: block; margin-top: 4px; font-size: 12px; opacity: .8; }
+.ntc-nopg { margin: 6px 0 0; font-size: 13px; font-style: italic; opacity: .6; }
+.ntc-more { display: block; margin-top: 6px; font-size: 12px; opacity: .7; }
